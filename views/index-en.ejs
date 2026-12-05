@@ -151,7 +151,7 @@
           </div>
         </div>
         <!-- Countdown timer Start-->
-        <div id="countdown-div" class="countdown">
+        <div id="countdown-div" class="countdown" hidden>
           <h1 id="index-countdown-headline">Presale ends in:</h1>
           <div id="countdown">
             <ul>
@@ -174,14 +174,14 @@
                 <div class="price-area">
                   <!-- Discount percent area start-->
                   <div class="discount-percent-area">
-                    <span id="por-n1-ind" class="discount-percent"></span>
+                    <span id="por-n1-ind" class="discount-percent"><%= prices.level1.single.discount %></span>
                     <span class="discount-percent-text"><b>Presale</b></span>
                   </div>
                   <!-- Discount percent area end-->
 
                   <!-- Current price area start-->
                   <div class="current-price-area">
-                    <span id="pd-n1-ind" class="current-price"></span>
+                    <span id="pd-n1-ind" class="current-price"><%= prices.level1.single.sale %></span>
                     <span class="current-price-text">pesos</span>
                   </div>
                   <!-- Current price area end-->
@@ -189,7 +189,7 @@
                   <!-- List price area start-->
                   <div class="list-price-area">
                     <span class="list-price-text">List price: </span>
-                    <span id="pl-n1-ind" class="list-price"></span>
+                    <span id="pl-n1-ind" class="list-price"><%= prices.level1.single.list %></span>
                     <span> pesos</span>
                   </div>
                   <!-- List price area end-->
@@ -222,14 +222,14 @@
                 <div class="price-area">
                   <!-- Discount percent area start-->
                   <div class="discount-percent-area">
-                    <span id="por-n1-par" class="discount-percent"></span>
+                    <span id="por-n1-par" class="discount-percent"><%= prices.level1.couple.discount %></span>
                     <span class="discount-percent-text"><b>Presale</b></span>
                   </div>
                   <!-- Discount percent area end-->
 
                   <!-- Current price area start-->
                   <div class="current-price-area">
-                    <span id="pd-n1-par" class="current-price"></span>
+                    <span id="pd-n1-par" class="current-price"><%= prices.level1.couple.sale %></span>
                     <span class="current-price-text">pesos</span>
                   </div>
                   <!-- Current price area end-->
@@ -237,7 +237,7 @@
                   <!-- List price area start-->
                   <div class="list-price-area">
                     <span class="list-price-text">List price: </span>
-                    <span id="pl-n1-par" class="list-price"></span>
+                    <span id="pl-n1-par" class="list-price"><%= prices.level1.couple.list %></span>
                     <span> pesos</span>
                   </div>
                   <!-- List price area end-->

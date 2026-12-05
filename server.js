@@ -19,6 +19,8 @@ const app = express();
 // correctly regardless of the working directory it is launched from.
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));
+// Class prices, available in every view as `prices`
+app.locals.prices = require("./config/prices");
 // Gzip HTML, CSS and JS responses before sending them to the browser.
 // Registered before the static handler so it covers static assets too.
 app.use(compression());

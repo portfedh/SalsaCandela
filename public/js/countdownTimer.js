@@ -42,6 +42,9 @@
       (distance % minute) / second
     );
 
+    // The countdown starts hidden so it never shows up without numbers
+    document.getElementById("countdown-div").hidden = false;
+
     // Action when countdown reaches zero
     if (distance < 0) {
       // Hide the countdown display
