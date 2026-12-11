@@ -52,7 +52,6 @@ const esToEnPath = {
   "/sucursales": "/branches",
   "/confirmacion-email": "/email-confirmation",
   "/cambiar-contrasena": "/reset-password",
-  "/guia-codi": "/codi-guide",
   "/politica-devoluciones": "/refund-policy",
 };
 const enToEsPath = Object.fromEntries(

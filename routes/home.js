@@ -26,7 +26,6 @@ router.get("/aviso-privacidad", homeCtrl.getAvisoPrivacidad);
 router.get("/sucursales", homeCtrl.getSucursales);
 router.get("/confirmacion-email", homeCtrl.getEmailConfirmation);
 router.get("/cambiar-contrasena", homeCtrl.getPasswordReset);
-router.get("/guia-codi", homeCtrl.getStoreGuiaCodi);
 router.get("/politica-devoluciones", homeCtrl.getPoliticaDevoluciones);
 
 // Redirects
@@ -68,7 +67,6 @@ router.get("/en/privacy-policy", homeCtrl.getAvisoPrivacidadEnglish);
 router.get("/en/branches", homeCtrl.getSucursalesEnglish);
 router.get("/en/email-confirmation", homeCtrl.getEmailConfirmationEnglish);
 router.get("/en/reset-password", homeCtrl.getPasswordResetEnglish);
-router.get("/en/codi-guide", homeCtrl.getStoreGuiaCodiEnglish);
 router.get("/en/refund-policy", homeCtrl.getPoliticaDevolucionesEnglish);
 
 // English Redirects
@@ -107,7 +105,6 @@ const enLegacyRedirects = {
   "/en/sucursales": "/en/branches",
   "/en/confirmacion-email": "/en/email-confirmation",
   "/en/cambiar-contrasena": "/en/reset-password",
-  "/en/guia-codi": "/en/codi-guide",
   "/en/politica-devoluciones": "/en/refund-policy",
 };
 Object.entries(enLegacyRedirects).forEach(([from, to]) => {

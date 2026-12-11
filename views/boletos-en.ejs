@@ -82,14 +82,14 @@
     <!-- Include custom mobile nav script -->
     <script src="/js/mobileNavigation.js"></script>
 
-    <!-- Include payment modal -->
+    <!-- Include payment handler -->
     <%- include('partials/payment_modal') -%>
 
-    <!-- Auto-open modal -->
+    <!-- Send the visitor straight to checkout -->
     <script>
-      // Auto-open the payment modal when page loads
+      // Redirect to the card checkout when the page loads
       window.addEventListener('DOMContentLoaded', function() {
-        showPaymentOptions();
+        handlePayment();
       });
     </script>
 

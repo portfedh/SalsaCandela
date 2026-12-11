@@ -8,7 +8,7 @@
 // appear in search results (confirmations, password reset, 404). They carry no
 // standalone value to a searcher and only dilute the indexed pages.
 //
-// Pages with their own head partial (guia-codi, sucursales, siguiente) already
+// Pages with their own head partial (sucursales, siguiente) already
 // define their own tags and are intentionally absent from this map.
 
 const seoMeta = {

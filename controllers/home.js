@@ -338,17 +338,6 @@ module.exports = {
     });
   },
 
-  getStoreGuiaCodi: (req, res) => {
-    res.render("guia-codi.ejs", {
-      lang: 'es',
-      pageHeader: {
-        title: 'Guía CoDi<span class="reg-symbol">®</span>',
-        subtitle: "Tu guía completa para pagos digitales instantáneos",
-      },
-      paymentMode: process.env.PAYMENT_MODE,
-    });
-  },
-
   getStoreParty: async (req, res) => {
     const config = await getPartyConfigData();
     const activeLocationData = extractActiveLocation(config);
@@ -648,17 +637,6 @@ module.exports = {
       pageHeader: {
         title: "Private Classes",
         subtitle: "Personalized attention for your learning",
-      },
-      paymentMode: process.env.PAYMENT_MODE,
-    });
-  },
-
-  getStoreGuiaCodiEnglish: (req, res) => {
-    res.render("guia-codi-en.ejs", {
-      lang: 'en',
-      pageHeader: {
-        title: 'CoDi Guide<span class="reg-symbol">®</span>',
-        subtitle: "Your complete guide for instant digital payments",
       },
       paymentMode: process.env.PAYMENT_MODE,
     });

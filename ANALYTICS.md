@@ -7,7 +7,7 @@ This document outlines all analytics tracking implemented in the Salsa Candela w
 ### Google Analytics 4
 - **Property ID**: `G-CVYCZ5NTSK`
 - **Implementation**: Google Tag Manager (gtag.js)
-- **Location**: Included in all page head partials (store_head.ejs, codi_head.ejs, sucursales_head.ejs, siguiente_head.ejs)
+- **Location**: Included in all page head partials (store_head.ejs, sucursales_head.ejs, siguiente_head.ejs)
 
 ### TikTok Pixel
 - **Pixel ID**: `D459FP3C77U6O1UKP1RG`
@@ -62,8 +62,8 @@ Tracks which payment method users select in the payment modal.
 ```javascript
 {
   'event_category': 'Party Ticket Purchase',
-  'event_label': 'Party - CoDi' or 'Party - Tarjeta',
-  'payment_method': 'codi' or 'tarjeta',
+  'event_label': 'Party - Tarjeta',
+  'payment_method': 'tarjeta',
   'purchase_type': 'party_ticket',
   'has_referral_code': 'yes' or 'no'
 }
@@ -228,7 +228,7 @@ Tracks when users request more information.
 3. **Payment Method Preference**
    - Dimension: Payment Method
    - Metric: Event Count
-   - Shows CoDi vs Credit Card preference
+   - Card checkout intent
 
 4. **Social Media Effectiveness**
    - Dimension: Event Label (social platforms)

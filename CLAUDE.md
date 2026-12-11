@@ -43,7 +43,7 @@ The application follows two main patterns:
 
 1. **View Routes**: Render EJS templates for informational pages
    - Main pages: index, salsa, bachata, party (fiesta), FAQ, contact, individual classes (particulares)
-   - Informational pages: siguiente, sucursales, guia-codi, aviso-privacidad, politica-devoluciones
+   - Informational pages: siguiente, sucursales, aviso-privacidad, politica-devoluciones
    - Confirmation pages: confirmacion, email-confirmation, password reset (cambiar-contrasena)
 
 2. **Redirect Routes**: Handle form submissions and redirect to external admin system
@@ -69,12 +69,12 @@ Each view handler calls `res.render()` directly, passing a consistent set of loc
   - Home: index.ejs
   - Class pages: salsa.ejs, bachata.ejs, clases-individuales.ejs, siguiente.ejs
   - Party: fiesta.ejs, boletos.ejs
-  - Info pages: faq.ejs, sucursales.ejs, guia-codi.ejs
+  - Info pages: faq.ejs, sucursales.ejs
   - Legal: aviso-privacidad.ejs, politica-devoluciones.ejs
   - Confirmations: confirmacion.ejs, confirmacion-email.ejs, cambiar-contrasena.ejs
 
 - **Partials**: Located in `/views/partials/` for reusable components
-  - **Headers**: store_head.ejs, codi_head.ejs, sucursales_head.ejs, page_header.ejs
+  - **Headers**: store_head.ejs, sucursales_head.ejs, page_header.ejs
   - **Navigation**: store_header.ejs, store_header_with_custom_mobile.ejs
   - **Footer**: store_footer.ejs
   - **Tables**: store_salsa_table_full.ejs, store_salsa_table_mobile.ejs, store_bachata_table_full.ejs, store_bachata_table_mobile.ejs
@@ -93,7 +93,7 @@ Each view handler calls `res.render()` directly, passing a consistent set of loc
 
 - `server.js`: Main server configuration and Express setup
 - `config/.env`: Environment variables (not tracked in git)
-- `config/seoMeta.js`: Per-page `<title>`/description for pages sharing `store_head.ejs`. Pages with their own head partial (guia-codi, sucursales, siguiente) define their tags inline and are not listed there. Utility pages are marked `noindex`.
+- `config/seoMeta.js`: Per-page `<title>`/description for pages sharing `store_head.ejs`. Pages with their own head partial (sucursales, siguiente) define their tags inline and are not listed there. Utility pages are marked `noindex`.
 
 ### Routes & Controllers
 
@@ -136,7 +136,7 @@ The application heavily relies on an external admin system (`admin.salsa-candela
 #### EJS Templates
 
 - Use partials for reusable components to maintain DRY principles
-- Page-specific head elements are managed through dedicated partials (store_head.ejs, codi_head.ejs, sucursales_head.ejs)
+- Page-specific head elements are managed through dedicated partials (store_head.ejs, sucursales_head.ejs)
 - Responsive tables use separate partials for mobile and desktop views
 - All pages include consistent header/footer structure through partials
 
